@@ -1,0 +1,42 @@
+# Core
+streamlit>=1.40.0
+python-dotenv>=1.0.0
+requests>=2.32.0
+
+# Data Processing
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+scikit-learn>=1.5.0
+
+# Document Parsing
+pdfplumber>=0.11.0
+python-docx>=1.1.0
+python-pptx>=1.0.0
+
+# AI / LLM
+crewai>=0.100.0
+crewai-tools>=0.36.0
+langchain>=0.3.0
+langchain-ollama>=0.3.0
+langchain-community>=0.3.0
+
+# Visualization
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# RAG (Retrieval Augmented Generation)
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+
+# Statistical Analysis
+statsmodels>=0.14.0
+scipy>=1.14.0
+
+# Database Connectors
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+pymysql>=1.1.0
+
+# Report Generation
+reportlab>=4.2.0
